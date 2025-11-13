@@ -10,6 +10,8 @@ const Signup = () => {
   return (
     <View style={{ flex: 1, paddingLeft: 32, paddingTop: 63 }}>
       <View style={{ width: 185, height: 83 }}>
+
+        <Text>I am updated in Signup page from branch UI_Mastering_Product_Page</Text>
         <Text
           style={{ fontSize: 36, fontWeight: "bold", fontFamily: "Montserrat" }}
         >
