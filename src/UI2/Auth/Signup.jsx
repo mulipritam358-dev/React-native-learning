@@ -3,20 +3,32 @@ import React, { useState } from "react";
 import FontAwesome5 from "@expo/vector-icons/FontAwesome5";
 import MaterialIcons from "@expo/vector-icons/MaterialIcons";
 // import {GoogleIcon} from "../../assets/Icons";
-import GoogleIcon from "../../assets/Icons";
+// import GoogleIcon from "../../assets/Icons";
 
 const Signup = () => {
   const [secure, setSecure] = useState(true);
   return (
     <View style={{ flex: 1, paddingLeft: 32, paddingTop: 63 }}>
       <View style={{ width: 185, height: 83 }}>
-
-        <Text>I am updated in Signup page from branch UI_Mastering_Product_Page</Text>
         <Text
           style={{ fontSize: 36, fontWeight: "bold", fontFamily: "Montserrat" }}
         >
           Welcome Back!
         </Text>
+      </View>
+      {/* Sign up link (touchable) */}
+      <View style={{ width: 317, alignItems: 'center', marginTop: 20 }}>
+        <View style={{ flexDirection: 'row', alignItems: 'center' }}>
+          <Text style={{ fontSize: 12, color: '#666' }}>Don't have an account? </Text>
+          <TouchableOpacity
+            onPress={() => {
+              // TODO: navigate to SignUp / Register screen
+            }}
+            accessibilityLabel="Sign up"
+          >
+            <Text style={{ fontSize: 12, color: '#F83758', fontWeight: '600' }}>Sign up</Text>
+          </TouchableOpacity>
+        </View>
       </View>
 
       <View style={{ marginTop: 36 }}>
@@ -116,36 +128,99 @@ const Signup = () => {
           marginTop: 130,
           width: 317,
           height: 91,
-          display: "flex",
           alignItems: "center",
-          justifyContent: "center",
         }}
       >
         <View
           style={{
             width: 194,
             alignItems: "center",
-            borderColor: "red",
-            borderWidth: 3,
-            height: 136,
+            height: 136
           }}
         >
           <Text>-OR Continue with-</Text>
 
           <View
             style={{
-              marginTop: 35,
               display: "flex",
               flexDirection: "row",
-              alignItems: "center",
               justifyContent: "space-between",
-              borderColor: "green",
-              borderWidth: 3,
-              width: 185,
-              height: 56,
+              width: 180,
+              marginTop: 20,
             }}
           >
-            <GoogleIcon />
+            <TouchableOpacity>
+              <View
+                style={{
+                  width: 54,
+                  height: 54,
+                  borderWidth: 1,
+                  alignItems: "center",
+                  justifyContent: "center",
+                  borderRadius: 50,
+                  borderColor: "#F83758",
+                }}
+              >
+                <Image
+                  style={{ width: 24, height: 24 }}
+                  source={require("../Images/Google_icon.webp")}
+                />
+              </View>
+            </TouchableOpacity>
+            <TouchableOpacity>
+              <View
+                style={{
+                  width: 54,
+                  height: 54,
+                  borderWidth: 1,
+                  alignItems: "center",
+                  justifyContent: "center",
+                  borderRadius: 50,
+                  borderColor: "#F83758",
+                }}
+              >
+                <Image
+                  style={{ width: 24, height: 24 }}
+                  source={require("../Images/apple-logo.webp")}
+                />
+              </View>
+            </TouchableOpacity>
+            <TouchableOpacity>
+              <View
+                style={{
+                  width: 54,
+                  height: 54,
+                  borderWidth: 1,
+                  alignItems: "center",
+                  justifyContent: "center",
+                  borderRadius: 50,
+                  borderColor: "#F83758",
+                }}
+              >
+                <Image
+                  style={{ width: 24, height: 24 }}
+                  source={require("../Images/facebook-icon.webp")}
+                />
+              </View>
+            </TouchableOpacity>
+          </View>
+
+          <View style={{ marginTop: 20 }}>
+                    <View style={{ flexDirection: 'row', alignItems: 'center' }}>
+          <Text style={{ fontSize: 14, color: '#666' }}>Don't have an account? </Text>
+          <TouchableOpacity
+            onPress={() => {
+              // TODO: navigate to SignUp / Register screen
+            }}
+            accessibilityLabel="Sign up"
+          >
+            <Text style={{ fontSize: 14, color: '#F83758', fontWeight: 'semibold' }}>Sign up</Text>
+          </TouchableOpacity>
+        </View>
+            {/* <Text>
+              Create An Account </Text><Text>
+                <Text style={{color: "#F83758", fontWeight: "semibold", fontSize: 14}}>Sign Up</Text>
+            </Text> */}
           </View>
         </View>
       </View>
